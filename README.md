@@ -47,3 +47,18 @@ As the name suggests, quite obviously, a synthetic dataset is a repository of da
 * If it is used for classification algorithms, then the degree of class separation should be controllable to make the learning problem easy or hard,
 * Random noise can be interjected in a controllable manner
 * For a regression problem, a complex, non-linear generative process can be used for sourcing the data
+
+
+## Reproducible notebook execution
+
+Use Python 3.12 or 3.13 in an isolated environment. From the repository root:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python scripts/run_notebooks.py --ci
+```
+
+Use `python -m notebook` for interactive exploration. GitHub Actions executes
+all notebooks in new kernels and uploads outputs as artifacts; checked-in
+notebooks intentionally have no stale execution outputs. See MODERNIZATION_REPORT.md.
