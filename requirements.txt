@@ -1,0 +1,13 @@
+# Python 3.11/3.12. utils, timeseries and time_series_generators are local
+# modules; execute notebooks with the repository utilities on the import path.
+# The legacy tslearn neural-network examples may need API updates.
+notebook
+ipykernel
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+sympy
+pydbgen
+tslearn
