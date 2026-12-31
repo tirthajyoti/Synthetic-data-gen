@@ -1,13 +1,11 @@
-# Python 3.11/3.12. utils, timeseries and time_series_generators are local
-# modules; execute notebooks with the repository utilities on the import path.
-# The legacy tslearn neural-network examples may need API updates.
-notebook
-ipykernel
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-sympy
-pydbgen
-tslearn
+# CPU-only notebook environment: Python 3.12 and 3.13
+notebook>=7,<8
+ipykernel>=6.29,<8
+numpy>=2.2,<3
+pandas>=2.2,<4
+matplotlib>=3.9,<4
+seaborn>=0.13,<0.14
+scikit-learn>=1.6,<2
+sympy>=1.13,<2
+Faker>=40,<41
+tslearn>=0.11,<0.12
